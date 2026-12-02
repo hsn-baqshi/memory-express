@@ -1,7 +1,6 @@
 const CACHE_NAME = "memory-express-v1";
 const GAME_FILES = [
   "./",
-  "./assets/.keep",
   "./assets/app-icon.png",
   "./assets/apple-touch-icon.png",
   "./assets/audio/correct-0.mp3",
