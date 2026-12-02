@@ -1,0 +1,9 @@
+{
+  "style": "premium children's storybook illustration, soft pastel watercolor and gouache, blush pink lavender mint cream and gold palette, dreamy magical light, highly detailed, no text, no words, no letters, no watermark",
+  "size": "1024x1024",
+  "assets": [
+    { "name": "pip-conductor", "prompt": "an adorable tiny anthropomorphic baby gray mouse train conductor, wearing a deep lavender velvet conductor hat with gold trim and a smart mint jacket with gold buttons, holding a little golden whistle, full body standing and waving, cheerful, isolated on a perfectly flat solid warm cream background, no shadow on the floor" },
+    { "name": "memory-train", "prompt": "a magical pastel steam train seen from the side, ornate rose-pink locomotive with gold filigree and a small crown, three open glass passenger carriages decorated with flowers, puffs of pearl-white steam, full train visible, isolated on a perfectly flat solid warm cream background, no floor, no shadow" },
+    { "name": "app-icon", "prompt": "square children's game app icon artwork, edge-to-edge full-bleed pastel sky background with no matte and no rounded card, featuring a charming pastel pink and lavender magical steam train with a gold crown on the front, rolling through flower-shaped golden clouds, centered composition, simple bold readable silhouette, rich glowing colors, painterly storybook finish, no text, no words, no letters, no border, no frame" }
+  ]
+}

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#bb9bd4">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="description" content="Princess Poppy's Memory Express: a gentle photographic-memory train adventure with animal friends, English words and a living magical world.">
+  <title>Princess Poppy's Memory Express</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-screen="home" data-room="depot">
+  <svg class="svg-defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="i-star" viewBox="0 0 40 40"><path d="M20 2 25 14l13 2-9 9 2 13-11-6-11 6 2-13-9-9 13-2z" fill="currentColor"/></symbol>
+      <symbol id="i-lantern" viewBox="0 0 48 64"><path d="M24 1v7M15 8h18M12 13h24l4 29-8 10H16L8 42z" fill="currentColor"/><path d="M16 18h16l2 20-4 8H18l-4-8z" fill="#fff6c5"/><path d="M17 54h14M19 58h10" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+      <symbol id="i-sound" viewBox="0 0 48 48"><path d="M8 18h8l11-9v30l-11-9H8z" fill="currentColor"/><path d="M33 17a11 11 0 0 1 0 14M38 11a19 19 0 0 1 0 26" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></symbol>
+      <symbol id="i-mute" viewBox="0 0 48 48"><path d="M8 18h8l11-9v30l-11-9H8z" fill="currentColor"/><path d="m32 18 12 12m0-12L32 30" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round"/></symbol>
+      <symbol id="i-home" viewBox="0 0 48 48"><path d="M24 5 4 23h7v19h10V30h6v12h10V23h7z" fill="currentColor"/></symbol>
+      <symbol id="i-back" viewBox="0 0 48 48"><path d="m30 8-16 16 16 16" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-book" viewBox="0 0 64 54"><path d="M4 6c10-3 20-2 28 5v38C23 42 13 41 4 44zm56 0c-10-3-20-2-28 5v38c9-7 19-8 28-5z" fill="currentColor"/><path d="M32 12v36" stroke="#fff1ce" stroke-width="3"/></symbol>
+      <symbol id="i-train" viewBox="0 0 80 58"><path d="M9 20h38c4 0 7 3 7 7v14H9z" fill="currentColor"/><path d="M50 26h14l10 15H50z" fill="currentColor"/><path d="M18 8h23v20H18z" fill="#fff3d6"/><circle cx="24" cy="45" r="7" fill="#fff3d6"/><circle cx="54" cy="45" r="7" fill="#fff3d6"/><circle cx="68" cy="45" r="6" fill="#fff3d6"/><path d="M15 12h5v9h-5zm9 0h5v9h-5zm9 0h5v9h-5z" fill="currentColor"/></symbol>
+      <symbol id="i-lock" viewBox="0 0 48 48"><path d="M13 21v-6a11 11 0 0 1 22 0v6h4v24H9V21zm7 0h8v-6a4 4 0 0 0-8 0z" fill="currentColor"/><circle cx="24" cy="32" r="3" fill="#fff8e6"/></symbol>
+      <symbol id="i-sparkle" viewBox="0 0 50 50"><path d="m25 2 4 18 18 5-18 4-4 19-4-19-19-4 19-5z" fill="currentColor"/></symbol>
+      <symbol id="i-check" viewBox="0 0 48 48"><path d="m8 24 11 12L41 9" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-pair" viewBox="0 0 64 48"><path d="M32 7C20-5 3 1 4 18c1 15 18 23 28 28 10-5 27-13 28-28C61 1 44-5 32 7" fill="none" stroke="currentColor" stroke-width="5"/></symbol>
+      <symbol id="i-camera" viewBox="0 0 80 58"><path d="m22 13 7-9h22l7 9h8c7 0 11 4 11 11v23c0 6-4 10-10 10H13C6 57 3 53 3 47V24c0-7 4-11 11-11z" fill="currentColor"/><circle cx="40" cy="34" r="16" fill="#fff7e8"/><circle cx="40" cy="34" r="11" fill="#ad8cc7"/><circle cx="40" cy="34" r="6" fill="#6e5187"/><circle cx="67" cy="23" r="3" fill="#fff7e8"/></symbol>
+    </defs>
+  </svg>
+
+  <div id="world" class="world" aria-hidden="true">
+    <div class="world-art world-art-a" id="world-art-a"></div>
+    <div class="world-art world-art-b" id="world-art-b"></div>
+    <div class="world-wash"></div>
+    <div class="cloud cloud-one"></div><div class="cloud cloud-two"></div><div class="cloud cloud-three"></div>
+    <div class="sun-glow"></div>
+    <div id="world-lanterns" class="world-lanterns"></div>
+    <div id="world-fireflies" class="world-fireflies"></div>
+    <div id="world-garden" class="world-garden"></div>
+    <div id="world-friends" class="world-friends"></div>
+    <div class="world-train" aria-hidden="true">
+      <div class="train-puffs"><i></i><i></i><i></i></div>
+      <img src="assets/memory-train.png" alt="">
+      <div class="train-track"></div>
+    </div>
+    <div class="foreground-hills"></div>
+  </div>
+  <div id="travel" class="travel" aria-hidden="true"><div class="travel-cloud"></div><div class="travel-train"><img src="assets/memory-train.png" alt=""></div><div class="travel-copy">Next stop...</div></div>
+  <div id="effects" class="effects" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <button id="home-button" class="round-button" type="button" aria-label="Return home" hidden><svg viewBox="0 0 48 48"><use href="#i-back"></use></svg></button>
+    <div class="brand-mini"><svg viewBox="0 0 80 58"><use href="#i-train"></use></svg><span>Memory Express</span></div>
+    <div class="topbar-right">
+      <div class="lantern-pill" aria-label="Memory lanterns"><svg viewBox="0 0 48 64"><use href="#i-lantern"></use></svg><strong id="lantern-count">0</strong><span>/ 20</span></div>
+      <button id="album-top" class="round-button" type="button" aria-label="Open the Memory Book"><svg viewBox="0 0 64 54"><use href="#i-book"></use></svg></button>
+      <button id="sound-button" class="round-button" type="button" aria-label="Sound on"><svg viewBox="0 0 48 48"><use href="#i-sound"></use></svg></button>
+    </div>
+  </header>
+
+  <button id="pip" class="pip" type="button" aria-label="Ask Pip for a hint">
+    <span class="pip-glow"></span><img src="assets/pip-conductor.png" alt="" draggable="false"><span class="pip-name">Pip</span>
+  </button>
+  <button id="pip-speech" class="pip-speech" type="button" hidden></button>
+
+  <main>
+    <section id="home-screen" class="screen home-screen">
+      <div class="home-layout">
+        <div class="home-copy">
+          <span class="eyebrow">Princess Poppy's</span>
+          <h1>Memory <em>Express</em></h1>
+          <p class="home-tagline">Every little memory lights up a magical world.</p>
+          <button id="start-button" class="journey-button" type="button">
+            <span class="button-seal"><svg viewBox="0 0 80 58"><use href="#i-train"></use></svg></span>
+            <span><strong id="start-title">All aboard!</strong><small id="start-subtitle">Begin your memory journey</small></span>
+            <span class="button-arrow">›</span>
+          </button>
+          <div class="home-links">
+            <button id="album-home" class="text-button" type="button"><svg viewBox="0 0 64 54"><use href="#i-book"></use></svg>My Memory Book</button>
+            <button id="how-button" class="text-button" type="button"><svg viewBox="0 0 50 50"><use href="#i-sparkle"></use></svg>How to play</button>
+          </div>
+        </div>
+        <div class="home-visual">
+          <div class="hero-frame"><img src="assets/memory-train.png" alt="A magical pastel steam train with a golden crown"><div class="hero-sparkles"><i></i><i></i><i></i><i></i></div></div>
+          <div class="hero-ticket"><span>THE DREAM LINE</span><strong>One magical memory at a time</strong><small>20 stops · 9 animal friends · no hurry</small></div>
+        </div>
+      </div>
+      <div class="home-friends" id="home-friends" aria-label="Meet the animal friends"></div>
+    </section>
+
+    <section id="journey-screen" class="screen journey-screen" hidden>
+      <div class="journey-board">
+        <div class="journey-heading">
+          <span class="eyebrow">The Dream Line</span>
+          <h2>Where shall we remember?</h2>
+          <p><strong id="journey-count">0</strong> of 20 lanterns are glowing. Pick any open stop—or play one again!</p>
+        </div>
+        <div id="station-list" class="station-list"></div>
+        <div class="friend-shelf">
+          <div><span class="eyebrow">English word friends</span><h3>Tap a friend to hear their name</h3></div>
+          <div id="friend-shelf" class="friend-shelf-list"></div>
+        </div>
+        <div class="journey-actions">
+          <button id="book-button" class="small-button" type="button"><svg viewBox="0 0 64 54"><use href="#i-book"></use></svg>My Memory Book</button>
+          <button id="journey-home" class="small-button" type="button">Back to the station</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="game-screen" class="screen game-screen" hidden>
+      <div class="game-board">
+        <div class="game-heading">
+          <button id="game-back" class="round-button small-round" type="button" aria-label="Back to the Dream Line"><svg viewBox="0 0 48 48"><use href="#i-back"></use></svg></button>
+          <div class="game-title"><span id="room-kicker">Firefly Hollow · Stop 1</span><h2 id="room-name">Firefly Hollow</h2></div>
+          <div id="round-pips" class="round-pips" aria-label="Challenge progress"></div>
+        </div>
+        <div class="prompt-panel">
+          <button id="prompt-sound" class="prompt-sound" type="button" aria-label="Hear the instruction again"><svg viewBox="0 0 48 48"><use href="#i-sound"></use></svg></button>
+          <p id="prompt-text" role="status" aria-live="polite">Look carefully.</p>
+        </div>
+        <div id="game-stage" class="game-stage"></div>
+        <div id="game-controls" class="game-controls"></div>
+        <button id="pip-hint" class="hint-button" type="button"><svg viewBox="0 0 50 50"><use href="#i-sparkle"></use></svg>Pip's hint</button>
+      </div>
+    </section>
+
+    <section id="album-screen" class="screen album-screen" hidden>
+      <div class="album-board">
+        <div class="album-heading">
+          <span class="eyebrow">Pressed flowers, little stories</span>
+          <h2>My Memory Book</h2>
+          <p id="album-subtitle">Tap a glowing page to hear its English story.</p>
+        </div>
+        <div id="album-grid" class="album-grid"></div>
+        <div class="journey-actions">
+          <button id="album-back" class="small-button" type="button">Back to the Dream Line</button>
+          <button id="album-journey" class="small-button" type="button">Choose a stop</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="word-card" class="word-card" hidden>
+    <button id="word-replay" type="button" aria-label="Hear this word again"><svg viewBox="0 0 48 48"><use href="#i-sound"></use></svg></button>
+    <img id="word-image" alt="">
+    <span><strong id="word-name">Bunny</strong><small id="word-phrase">a soft little bunny</small><em>Tap to hear it again</em></span>
+  </div>
+
+  <div id="reward" class="reward" hidden>
+    <div class="reward-card" role="dialog" aria-modal="true" aria-labelledby="reward-title">
+      <div id="reward-rays" class="reward-rays"></div>
+      <span id="reward-kicker" class="eyebrow">A new lantern is glowing</span>
+      <div id="reward-art" class="reward-art"></div>
+      <h2 id="reward-title">Beautiful remembering!</h2>
+      <p id="reward-text">Your memory made the world sparkle.</p>
+      <div id="reward-story" class="reward-story"></div>
+      <button id="reward-next" class="journey-button" type="button"><span class="button-seal"><svg viewBox="0 0 80 58"><use href="#i-train"></use></svg></span><span><strong>Ride to the next stop</strong><small>There is more magic ahead</small></span><span class="button-arrow">›</span></button>
+      <button id="reward-map" class="text-button" type="button">Look at the Dream Line</button>
+    </div>
+  </div>
+
+  <div id="finale" class="finale" hidden>
+    <div class="finale-rainbow"></div>
+    <div class="finale-card" role="dialog" aria-modal="true" aria-labelledby="finale-title">
+      <span class="eyebrow">All 20 lanterns are glowing</span>
+      <h2 id="finale-title">Royal Memory Keeper</h2>
+      <p>Princess Poppy and every animal friend are waiting aboard the Memory Express.</p>
+      <div class="finale-cast"><img src="assets/friend-princess.png" alt="Princess Poppy"><div id="finale-friends"></div></div>
+      <span class="finale-keepsake">20 magical stops · 20 English stories · Forever yours</span>
+      <div class="finale-actions">
+        <button id="finale-book" class="journey-button" type="button"><span class="button-seal"><svg viewBox="0 0 64 54"><use href="#i-book"></use></svg></span><span><strong>Open my Memory Book</strong><small>Read our stories together</small></span></button>
+        <button id="finale-play" class="small-button" type="button">Ride the Dream Line again</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="story-viewer" class="story-viewer" hidden>
+    <article class="story-page" role="dialog" aria-modal="true" aria-labelledby="story-title">
+      <button id="story-close" class="round-button story-close" type="button" aria-label="Close the story">×</button>
+      <span id="story-station" class="eyebrow">Firefly Hollow</span>
+      <h2 id="story-title">A little memory</h2>
+      <div id="story-art" class="story-art"></div>
+      <p id="story-text"></p>
+      <div id="story-words" class="story-words"></div>
+      <button id="story-listen" class="small-button" type="button"><svg viewBox="0 0 48 48"><use href="#i-sound"></use></svg>Listen again</button>
+    </article>
+  </div>
+
+  <div id="how-view" class="story-viewer" hidden>
+    <article class="story-page how-page" role="dialog" aria-modal="true" aria-labelledby="how-title">
+      <button id="how-close" class="round-button story-close" type="button" aria-label="Close the guide">×</button>
+      <span class="eyebrow">For a grown-up and a little detective</span>
+      <h2 id="how-title">How to ride</h2>
+      <div class="how-grid">
+        <div><strong>1</strong><p>Tap any open stop. Nothing is timed, and there are no wrong-answer penalties.</p></div>
+        <div><strong>2</strong><p>Each stop teaches a different kind of remembering: trails, seats, pairs and group photos.</p></div>
+        <div><strong>3</strong><p>Tap animals to hear their English names. Tap Pip whenever a little help would be kind.</p></div>
+        <div><strong>4</strong><p>Every win lights a lantern and changes the living train world. Twenty lanterns open the castle.</p></div>
+      </div>
+      <p class="how-note">Progress stays on this device. No accounts, ads, analytics or purchases.</p>
+    </article>
+  </div>
+
+  <div id="confetti" class="confetti" aria-hidden="true"></div>
+  <div id="announcer" class="visually-hidden" aria-live="polite"></div>
+  <script src="js/audio.js"></script>
+  <script src="js/main.js"></script>
+  <script>if ("serviceWorker" in navigator) window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {}));</script>
+</body>
+</html>

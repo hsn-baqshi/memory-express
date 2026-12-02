@@ -1,0 +1,12 @@
+{
+  "style": "magnificent children's storybook environment painting, soft pastel watercolor and gouache, blush pink lavender mint cream and gold palette, dreamy luminous atmosphere, richly detailed edges with a calm open center for a game interface, cinematic, no animals, no people, no train, no text, no words, no watermark",
+  "size": "1024x1024",
+  "assets": [
+    { "name": "bg-depot", "prompt": "majestic cloud kingdom railway depot at sunrise, floating pastel islands, distant rose-gold princess castle, whimsical arched railway pavilion framed by pink blossoms, lavender clouds and golden sunbeams, inviting open central sky" },
+    { "name": "bg-firefly", "prompt": "enchanted twilight forest clearing called Firefly Hollow, winding mossy stepping stones, giant friendly mushrooms, flower lanterns, thousands of glowing golden fireflies, lilac trees, calm open clearing in the center" },
+    { "name": "bg-petal", "prompt": "dreamy flower farm railway platform, rolling pastel hills, giant roses and tulips, tiny cottages, bunting ribbons, soft pink morning sky, winding open meadow in the center, no station sign, no signs, absolutely no writing anywhere" },
+    { "name": "bg-shell", "prompt": "magical pastel seaside lagoon called Shell Cove at dawn, gentle turquoise water, pearly spiral shells, coral arches, little islands, seafoam clouds, a calm open sandy shore in the center" },
+    { "name": "bg-starlight", "prompt": "storybook starlight meadow called Moonbeam Meadow at night, giant crescent moon, softly glowing wildflowers, distant observatory with a lavender dome, floating stars and wisps of aurora, calm open grassy center" },
+    { "name": "bg-castle", "prompt": "joyful rainbow castle courtyard festival, pastel pink and gold fairytale castle, grand carousel with flowers and gold lights, festive bunting, blooming gardens, glowing sky and soft rainbow, open central courtyard" }
+  ]
+}

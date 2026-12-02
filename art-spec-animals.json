@@ -1,0 +1,14 @@
+{
+  "style": "lavish children's storybook illustration, soft pastel watercolor and gouache, blush pink lavender mint cream and gold palette, dreamy magical light, highly detailed, adorable and gentle, no text, no words, no letters, no watermark, no border",
+  "size": "1024x1024",
+  "assets": [
+    { "name": "friend-bunny", "prompt": "portrait of an adorable fluffy white baby bunny with a pink satin bow beside one ear, huge sparkling eyes, gentle smile, centered within a glowing circular pastel mint background, full head and body visible" },
+    { "name": "friend-fox", "prompt": "portrait of an adorable rust-orange baby fox with a tiny gold crown, huge sparkling eyes, gentle smile, fluffy tail, centered within a glowing circular pastel peach background, full head and body visible" },
+    { "name": "friend-panda", "prompt": "portrait of an adorable chubby baby panda wearing a lavender bow, huge sparkling eyes, gentle smile, centered within a glowing circular blush pink background, full head and body visible" },
+    { "name": "friend-fawn", "prompt": "portrait of a gentle baby deer fawn with cream spots and a tiny pearl necklace, huge soulful eyes, centered within a glowing circular lavender background, full head and body visible" },
+    { "name": "friend-duckling", "prompt": "portrait of a fluffy yellow baby duckling with a little sailor collar, huge sparkling eyes, happy smile, centered within a glowing circular powder blue background, full head and body visible" },
+    { "name": "friend-kitten", "prompt": "portrait of a soft gray baby kitten wearing a rose-pink tiara and pearl collar, huge sparkling eyes, gentle smile, centered within a glowing circular pastel purple background, full head and body visible" },
+    { "name": "friend-puppy", "prompt": "portrait of a golden retriever baby puppy with a mint-green bow tie, huge warm brown eyes, joyful smile, centered within a glowing circular mint background, full head and body visible" },
+    { "name": "friend-owl", "prompt": "portrait of a round fluffy baby owl wearing tiny round gold glasses and a flower crown, huge wise eyes, sweet smile, centered within a glowing circular lilac background, full head and body visible" }
+  ]
+}

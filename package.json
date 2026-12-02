@@ -1,0 +1,16 @@
+{
+  "name": "memory-express",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Princess Poppy's Memory Express: a living photographic-memory train adventure with narrated English stories.",
+  "scripts": {
+    "start": "node tools/serve.js",
+    "test": "playwright test",
+    "build:sw": "node tools/build-sw.js",
+    "cap:sync": "npx cap sync android",
+    "cap:open": "npx cap open android"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1"
+  }
+}

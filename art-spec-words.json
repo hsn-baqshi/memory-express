@@ -1,0 +1,26 @@
+{
+  "style": "premium children's storybook illustration, soft pastel watercolor and gouache, blush pink lavender mint cream and gold palette, dreamy glowing light, single centered object, simple bold readable shape for a small child, warm pastel cream background with a few tiny sparkles, no text, no words, no letters, no watermark, no border, no frame",
+  "size": "1024x1024",
+  "assets": [
+    { "name": "firefly", "prompt": "one adorable glowing golden firefly with tiny translucent wings and a warm sparkle trail, centered" },
+    { "name": "lantern", "prompt": "one small golden paper lantern glowing warmly from inside, gentle floral pattern, centered" },
+    { "name": "mushroom", "prompt": "one cute round mushroom with a rose-pink cap and cream spots, soft moss at its base, centered" },
+    { "name": "owl", "prompt": "one adorable fluffy baby owl with huge kind eyes and a tiny flower crown, centered, full body" },
+    { "name": "rose", "prompt": "one beautiful pink rose in full bloom with two green leaves on a short stem, centered" },
+    { "name": "tulip", "prompt": "one pretty pastel pink tulip with a green stem and two leaves, centered" },
+    { "name": "daisy", "prompt": "one cheerful white daisy with a golden center, green stem and leaves, centered" },
+    { "name": "butterfly", "prompt": "one delicate pastel lavender and pink butterfly with patterned wings, centered" },
+    { "name": "shell", "prompt": "one pearly pink spiral seashell, softly iridescent, centered" },
+    { "name": "pearl", "prompt": "one luminous round pearl resting in a tiny open pastel shell, centered" },
+    { "name": "starfish", "prompt": "one cute pastel peach starfish with soft rounded arms and tiny dots, centered" },
+    { "name": "wave", "prompt": "one gentle curling turquoise wave with soft white seafoam, stylized and friendly, centered" },
+    { "name": "star", "prompt": "one glowing five-pointed golden star with a soft halo and tiny sparkles, centered" },
+    { "name": "moon", "prompt": "one gentle crescent moon in warm cream gold with a sleepy peaceful face, centered" },
+    { "name": "comet", "prompt": "one magical comet with a glowing golden head and a long sparkling lavender tail, centered" },
+    { "name": "dreamflower", "prompt": "one magical luminous flower with translucent lavender and mint petals and a glowing center, centered" },
+    { "name": "crown", "prompt": "one small golden princess crown with pink jewels and delicate filigree, centered" },
+    { "name": "carousel", "prompt": "one tiny ornate pastel carousel with a pink and gold striped roof and two little horses, centered" },
+    { "name": "fountain", "prompt": "one small ornate pastel stone fountain with gently sparkling turquoise water, centered" },
+    { "name": "rainbow", "prompt": "one soft pastel rainbow arch with seven gentle bands and tiny clouds at each end, centered" }
+  ]
+}

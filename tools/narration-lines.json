@@ -1,0 +1,354 @@
+[
+  {
+    "key": "welcome",
+    "text": "Welcome aboard the Memory Express. Every little memory lights up a magical world."
+  },
+  {
+    "key": "how",
+    "text": "Pick any stop. Look carefully, then tap what you remember. Pip can always help."
+  },
+  {
+    "key": "m-trail",
+    "text": "Watch the little lights. Then tap the same path."
+  },
+  {
+    "key": "m-seats",
+    "text": "Look who is sitting in each seat. Then tap the friends in the same order."
+  },
+  {
+    "key": "m-pairs",
+    "text": "Look at the friends holding hands. Then tap each pair."
+  },
+  {
+    "key": "m-missing",
+    "text": "Look at the group photo. Then find who is missing."
+  },
+  {
+    "key": "m-pack",
+    "text": "Look at the tray. Then pack exactly those friends on the train."
+  },
+  {
+    "key": "hint-trail",
+    "text": "Start with the light that glowed first. It is on the left."
+  },
+  {
+    "key": "hint-seats",
+    "text": "The first seat is on the left. Who sat there?"
+  },
+  {
+    "key": "hint-pairs",
+    "text": "Find two friends who were side by side in the photo."
+  },
+  {
+    "key": "hint-missing",
+    "text": "Look at the empty space in the photo. Who belongs there?"
+  },
+  {
+    "key": "hint-pack",
+    "text": "Count the friends on the tray. Only those friends go on the train."
+  },
+  {
+    "key": "correct-0",
+    "text": "You remembered! Your mind photo is so clear."
+  },
+  {
+    "key": "correct-1",
+    "text": "Beautiful remembering!"
+  },
+  {
+    "key": "correct-2",
+    "text": "You caught the magic!"
+  },
+  {
+    "key": "correct-3",
+    "text": "Your memory made the world sparkle!"
+  },
+  {
+    "key": "try-0",
+    "text": "Good try. Let your eyes take another look."
+  },
+  {
+    "key": "try-1",
+    "text": "Almost! Look once more."
+  },
+  {
+    "key": "reward",
+    "text": "A new lantern is glowing. Your memory made the world brighter."
+  },
+  {
+    "key": "finale",
+    "text": "You did it! All twenty lanterns are glowing. Welcome to the Rainbow Castle, Memory Keeper."
+  },
+  {
+    "key": "stop-glowberry-gate",
+    "text": "Glowberry Gate. Little fireflies are waking up in Firefly Hollow."
+  },
+  {
+    "key": "story-glowberry-gate",
+    "text": "The Firefly Lantern. Owl finds a tiny firefly at the gate. “Hello, little firefly!” The firefly lights the way home."
+  },
+  {
+    "key": "stop-lantern-lane",
+    "text": "Lantern Lane. Golden lanterns glow along the train line."
+  },
+  {
+    "key": "story-lantern-lane",
+    "text": "A Lantern for Pip. Pip hangs a golden lantern on the train. Bunny and Fox can see the path. What a cosy ride!"
+  },
+  {
+    "key": "stop-mushroom-circle",
+    "text": "Mushroom Circle. The animals are having a picnic."
+  },
+  {
+    "key": "story-mushroom-circle",
+    "text": "The Mushroom Picnic. Panda and Fawn share a picnic by a big mushroom. “Yum!” says Panda. “Thank you!” says Fawn."
+  },
+  {
+    "key": "stop-whispering-woods",
+    "text": "Whispering Woods. Someone is hiding among the trees."
+  },
+  {
+    "key": "story-whispering-woods",
+    "text": "Where Is Owl?. The animals play hide-and-seek in the woods. Owl hides in a tall tree. Can you find Owl?"
+  },
+  {
+    "key": "stop-rosebud-platform",
+    "text": "Rosebud Platform. A sweet rose is blooming at Petal Station."
+  },
+  {
+    "key": "story-rosebud-platform",
+    "text": "Poppy’s Rose. Poppy picks one pink rose at the station. She gives it to Puppy. “For me?” says Puppy. “Yes!” says Poppy."
+  },
+  {
+    "key": "stop-tulip-terrace",
+    "text": "Tulip Terrace. Tulips are dancing in the morning breeze."
+  },
+  {
+    "key": "story-tulip-terrace",
+    "text": "The Tulip Dance. Duckling dances between the tulips. One, two, three little steps! The flowers dance too."
+  },
+  {
+    "key": "stop-daisy-dell",
+    "text": "Daisy Dell. Daisy crowns for everyone!"
+  },
+  {
+    "key": "story-daisy-dell",
+    "text": "Daisy Crowns. Kitten and Bunny make daisy crowns. Kitten wears one. Bunny wears two!"
+  },
+  {
+    "key": "stop-butterfly-bend",
+    "text": "Butterfly Bend. A butterfly is looking for a friend."
+  },
+  {
+    "key": "story-butterfly-bend",
+    "text": "Butterfly Friends. A butterfly lands on Fox’s nose. Fox giggles. “You are my butterfly friend!”"
+  },
+  {
+    "key": "stop-pearl-pier",
+    "text": "Pearl Pier. Something shiny is waiting by the sea."
+  },
+  {
+    "key": "story-pearl-pier",
+    "text": "The Shell Surprise. Duckling finds a pink shell by the sea. Inside is a tiny pearl. “A treasure!” she says."
+  },
+  {
+    "key": "stop-coral-carousel",
+    "text": "Coral Carousel. A pearl parade is about to begin."
+  },
+  {
+    "key": "story-coral-carousel",
+    "text": "The Pearl Parade. Pip puts the pearl on a little cushion. All the animals come to see it. What a shiny parade!"
+  },
+  {
+    "key": "stop-seafoam-steps",
+    "text": "Seafoam Steps. Starfish is hopping on the stepping stones."
+  },
+  {
+    "key": "story-seafoam-steps",
+    "text": "Starfish Steps. Starfish shows Puppy the stepping stones. Hop, hop, hop! Puppy counts every one."
+  },
+  {
+    "key": "stop-mermaids-mirror",
+    "text": "Mermaid’s Mirror. Listen to the gentle waves."
+  },
+  {
+    "key": "story-mermaids-mirror",
+    "text": "Hello, Wave. Panda waves at the sea. The wave waves back! “Hello, wave!” says Panda."
+  },
+  {
+    "key": "stop-starfall-path",
+    "text": "Starfall Path. A little star is falling from the sky."
+  },
+  {
+    "key": "story-starfall-path",
+    "text": "A Star for Poppy. Poppy wishes on a falling star. The star lands in her hand. “I will keep you safe,” she says."
+  },
+  {
+    "key": "stop-comet-carousel",
+    "text": "Comet Carousel. The moon is sleepy in Moonbeam Meadow."
+  },
+  {
+    "key": "story-comet-carousel",
+    "text": "The Moon’s Blanket. The moon is sleepy. Fawn brings a soft cloud blanket. “Good night, moon,” says Fawn."
+  },
+  {
+    "key": "stop-crescent-cove",
+    "text": "Crescent Cove. A comet is zooming past the train."
+  },
+  {
+    "key": "story-crescent-cove",
+    "text": "The Comet Train. A comet zooms past the train. Owl draws it in the sky. Whoosh! What a fast comet!"
+  },
+  {
+    "key": "stop-dreamflower-field",
+    "text": "Dreamflower Field. Dreamflowers are opening in the moonlight."
+  },
+  {
+    "key": "story-dreamflower-field",
+    "text": "Dreamflowers. The dreamflowers open when everyone whispers good night. Poppy whispers, “Sweet dreams.”"
+  },
+  {
+    "key": "stop-crown-courtyard",
+    "text": "Crown Courtyard. Princess Poppy is wearing her golden crown."
+  },
+  {
+    "key": "story-crown-courtyard",
+    "text": "The Crown Parade. Poppy wears her golden crown. Every animal bows. “You are kind, Princess Poppy,” they say."
+  },
+  {
+    "key": "stop-royal-carousel",
+    "text": "Royal Carousel. The castle carousel is spinning with music."
+  },
+  {
+    "key": "story-royal-carousel",
+    "text": "The Carousel. The carousel spins with music. Bunny rides a unicorn. Fox rides a lion. Round and round!"
+  },
+  {
+    "key": "stop-friendship-fountain",
+    "text": "Friendship Fountain. Everyone is making a wish."
+  },
+  {
+    "key": "story-friendship-fountain",
+    "text": "The Wishing Fountain. Everyone drops a wish into the fountain. Poppy wishes for happy friends. The water sparkles."
+  },
+  {
+    "key": "stop-rainbow-throne",
+    "text": "Rainbow Throne. A rainbow is shining over the castle."
+  },
+  {
+    "key": "story-rainbow-throne",
+    "text": "The Rainbow Promise. All the friends stand under the rainbow. “We will remember this forever,” says Poppy."
+  },
+  {
+    "key": "word-firefly",
+    "text": "firefly. a tiny glowing firefly."
+  },
+  {
+    "key": "word-lantern",
+    "text": "lantern. a warm golden lantern."
+  },
+  {
+    "key": "word-mushroom",
+    "text": "mushroom. a round little mushroom."
+  },
+  {
+    "key": "word-owl",
+    "text": "owl. a wise little owl."
+  },
+  {
+    "key": "word-rose",
+    "text": "rose. a soft pink rose."
+  },
+  {
+    "key": "word-tulip",
+    "text": "tulip. a pretty pink tulip."
+  },
+  {
+    "key": "word-daisy",
+    "text": "daisy. a cheerful white daisy."
+  },
+  {
+    "key": "word-butterfly",
+    "text": "butterfly. a delicate butterfly."
+  },
+  {
+    "key": "word-shell",
+    "text": "shell. a pearly seashell."
+  },
+  {
+    "key": "word-pearl",
+    "text": "pearl. a shiny little pearl."
+  },
+  {
+    "key": "word-starfish",
+    "text": "starfish. a smiley starfish."
+  },
+  {
+    "key": "word-wave",
+    "text": "wave. a gentle little wave."
+  },
+  {
+    "key": "word-star",
+    "text": "star. a glowing little star."
+  },
+  {
+    "key": "word-moon",
+    "text": "moon. a sleepy crescent moon."
+  },
+  {
+    "key": "word-comet",
+    "text": "comet. a fast sparkling comet."
+  },
+  {
+    "key": "word-dreamflower",
+    "text": "dreamflower. a magical dreamflower."
+  },
+  {
+    "key": "word-crown",
+    "text": "crown. a golden princess crown."
+  },
+  {
+    "key": "word-carousel",
+    "text": "carousel. a spinning carousel."
+  },
+  {
+    "key": "word-fountain",
+    "text": "fountain. a sparkling fountain."
+  },
+  {
+    "key": "word-rainbow",
+    "text": "rainbow. a soft pastel rainbow."
+  },
+  {
+    "key": "word-bunny",
+    "text": "bunny. a soft little bunny."
+  },
+  {
+    "key": "word-fox",
+    "text": "fox. a clever little fox."
+  },
+  {
+    "key": "word-panda",
+    "text": "panda. a cuddly baby panda."
+  },
+  {
+    "key": "word-fawn",
+    "text": "fawn. a gentle baby deer."
+  },
+  {
+    "key": "word-duckling",
+    "text": "duckling. a fluffy yellow duckling."
+  },
+  {
+    "key": "word-kitten",
+    "text": "kitten. a pretty little kitten."
+  },
+  {
+    "key": "word-puppy",
+    "text": "puppy. a happy little puppy."
+  },
+  {
+    "key": "word-poppy",
+    "text": "Poppy. Princess Poppy."
+  }
+]

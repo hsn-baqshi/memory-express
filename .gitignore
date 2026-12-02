@@ -1,0 +1,10 @@
+node_modules/
+.venv/
+test-results/
+playwright-report/
+android/
+*.log
+.DS_Store
+Thumbs.db
+store-assets/
+

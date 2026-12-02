@@ -1,0 +1,17 @@
+{
+  "name": "Princess Poppy's Memory Express",
+  "short_name": "Memory Express",
+  "description": "A gentle photographic-memory train adventure with animal friends, English words and a living magical world.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fdf6f9",
+  "theme_color": "#bb9bd4",
+  "categories": ["games", "education", "kids"],
+  "icons": [
+    { "src": "assets/icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/app-icon.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any" },
+    { "src": "assets/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+  ]
+}
