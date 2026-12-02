@@ -16,6 +16,18 @@ async function boot(page) {
   await expect(page.locator("#home-screen")).toBeVisible();
 }
 
+async function waitForOfflineCache(page) {
+  await expect.poll(
+    () => page.evaluate(async () => {
+      const registration = await navigator.serviceWorker.getRegistration();
+      if (!registration || !registration.active || registration.active.state !== "activated") return 0;
+      const cache = await caches.open("memory-express-v1");
+      return (await cache.keys()).length;
+    }),
+    { timeout: 90000 },
+  ).toBeGreaterThanOrEqual(120);
+}
+
 async function openJourney(page) {
   await page.locator("#start-button").click();
   await expect(page.locator("#journey-screen")).toBeVisible();
@@ -279,10 +291,7 @@ test("all art and narration assets load", async ({ page, request }) => {
 
 test("the whole game reloads offline", async ({ page, context }) => {
   await boot(page);
-  await page.waitForFunction(async () => {
-    const registration = await navigator.serviceWorker.getRegistration();
-    return registration && registration.active && registration.active.state === "activated";
-  }, null, { timeout: 90000 });
+  await waitForOfflineCache(page);
   const cached = await page.evaluate(async () => {
     const cache = await caches.open("memory-express-v1");
     return (await cache.keys()).length;
@@ -300,10 +309,7 @@ test("the whole game reloads offline", async ({ page, context }) => {
 
 test("Memory Garden and Secret Palace caches are preserved", async ({ page, context }) => {
   await boot(page);
-  await page.waitForFunction(async () => {
-    const registration = await navigator.serviceWorker.getRegistration();
-    return registration && registration.active && registration.active.state === "activated";
-  }, null, { timeout: 90000 });
+  await waitForOfflineCache(page);
 
   await page.evaluate(async () => {
     const garden = await caches.open("memory-garden-v1");
@@ -317,10 +323,7 @@ test("Memory Garden and Secret Palace caches are preserved", async ({ page, cont
     if (registration) await registration.unregister();
   });
   await page.reload({ waitUntil: "networkidle" });
-  await page.waitForFunction(async () => {
-    const registration = await navigator.serviceWorker.getRegistration();
-    return registration && registration.active && registration.active.state === "activated";
-  }, null, { timeout: 90000 });
+  await waitForOfflineCache(page);
 
   const preserved = await page.evaluate(async () => {
     const garden = await caches.open("memory-garden-v1");
